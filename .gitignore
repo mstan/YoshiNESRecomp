@@ -12,8 +12,8 @@ nestopia-core
 # locally for reference, including its embedded .git with preserved/* tags).
 nesrecomp.vendored.bak/
 
-# Generated-output rollback backups
-generated/*.preregen.bak
+# Recompiler output is never committed; builds generate it in the build tree.
+/generated/
 
 build_ui/
 

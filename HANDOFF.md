@@ -199,7 +199,6 @@ F:/Projects/nesrecomp/build/recompiler/Release/NESRecomp.exe "Yoshi # NES.NES" -
 | `nesrecomp/runner/src/ppu_renderer.c` | Tile / sprite / palette rendering |
 | `nesrecomp/runner/src/mapper.c` | MMC1 banking |
 | `nesrecomp/runner/src/debug_server.c` | Add missing TCP queries here |
-| `extras.c` | Game hooks only — not a place to patch the bug |
 
 ## Files you must NOT touch
 

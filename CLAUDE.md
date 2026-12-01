@@ -164,14 +164,11 @@ with this project — do not switch back without fixing the parser.
 | File | Purpose | Edit? |
 |------|---------|-------|
 | `game.cfg` | Recompiler config (data regions, extra funcs) | Yes |
-| `extras.c` | Game hooks, TCP init, verify-mode glue | Yes |
 | `verify_mode.c/h` | Dual-execution verification | Yes |
 | `nestopia_bridge.cpp/h` | C++ bridge to embedded Nestopia | Yes if needed |
 | `CMakeLists.txt` / `nestopia_cmake.cmake` | Build | Yes if needed |
 | `nesrecomp/recompiler/src/*.c` | Recompiler (mirror of upstream) | Sync from upstream, then edit |
 | `nesrecomp/runner/src/*.c` | Runner (mirror of upstream) | Sync from upstream, then edit |
-| `generated/yoshi_full.c` | Recompiled 6502 → C | **NEVER** |
-| `generated/yoshi_dispatch.c` | Dispatch table | **NEVER** |
 
 ---
 
